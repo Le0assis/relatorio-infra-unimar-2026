@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório 2026 da Infraestrutura</title>
+<meta name="claude:search" content="Apresentação em slides do relatório anual 2026 da equipe de infraestrutura e manutenção do Hospital Beneficente UNIMAR. Passa-se de slide arrastando para o lado, pelas setas do teclado ou pelos botões. Visual institucional em azul-marinho e verde-água com ilustrações vetoriais de cada área, quadros antes e depois, gráficos de rosca, barras, medidores e linha do tempo. Também chamada de deck, slideshow ou relatório de gestão da manutenção hospitalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Cores do Hospital Beneficente UNIMAR (tiradas do logo) */
+:root{--navy:#1A3D6C;--deep:#112B4F;--teal:#14A7A0;--teal2:#7FD6D0;--sky:#CFE3F4;
+color-scheme:light dark;--bg:light-dark(#ffffff,#0c1729);--ink:light-dark(#13233d,#eaf0f8);--muted:light-dark(#3f5270,#b3c1d4);--card:light-dark(#eef4fa,#15253f);--line:light-dark(#d6e1ee,#26395a);--tint:light-dark(#e3f5f4,#123c44);--hd:light-dark(#1A3D6C,#ffffff);--tk:light-dark(#0f8a84,#4fd1c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:20px/1.45 Inter,system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.06;margin:0;color:var(--hd)}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
+<symbol id="saw" viewBox="0 0 24 24"><path d="M3 17 15 5l4 4-12 12H3z"/><path d="M6 14l2 2M9 11l2 2M12 8l2 2"/></symbol>
+<symbol id="build" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></symbol>
+<symbol id="wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+<symbol id="fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 10c-1-4 1-7 4-7 2 0 2 3-1 5M14 12c4-1 7 1 7 4 0 2-3 2-5-1M12 14c1 4-1 7-4 7-2 0-2-3 1-5M10 12c-4 1-7-1-7-4 0-2 3-2 5 1"/></symbol>
+<symbol id="flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-5 5-5 8a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15v3M11 10v8M15 12v6M19 6v12"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="cyl" viewBox="0 0 24 24"><rect x="7" y="6" width="10" height="16" rx="4"/><path d="M10 6V3h4v3"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M9 11h6M9 15h4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="tap" viewBox="0 0 24 24"><path d="M5 9h14v4a5 5 0 0 1-5 5h-4a5 5 0 0 1-5-5z"/><path d="M12 18v3M9 21h6M8 9V5h8v4"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M3 4h3l2 11h11l2-8H7"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></symbol>
+<symbol id="gauge" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-4"/></symbol>
+<symbol id="bed" viewBox="0 0 24 24"><path d="M2 20V6M2 16h20v4M22 16v-4a3 3 0 0 0-3-3h-8v7"/><circle cx="6.5" cy="11.5" r="2"/></symbol>
+</svg>
+<style>
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;width:100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);padding-bottom:68px}
+.p{background:var(--navy);color:#fff;padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.p .tag{font-weight:600;color:var(--teal2);font-size:17px}
+.p .kpi{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(46px,5.4vw,80px);line-height:1;color:#fff}
+.p .kpi small{display:block;font:500 18px/1.35 Inter,sans-serif;color:#d3e2f3;margin-top:8px}
+.p .ttl{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(26px,2.6vw,38px);line-height:1.1}
+.scene{flex:1;display:flex;align-items:flex-end;justify-content:center;min-height:180px}
+.scene svg{width:100%;height:100%;max-height:420px}
+.c{padding:clamp(22px,3.4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.c h2{font-size:clamp(30px,3.3vw,52px)}
+.lead{font-size:clamp(19px,1.55vw,23px);color:var(--muted);max-width:60ch;margin:0}
+.list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border-radius:16px;padding:18px 20px}
+.list li>svg.i{width:52px;height:52px;padding:12px;border-radius:14px;background:var(--tint);color:var(--tk)}
+.list b{display:block;font-weight:700;font-size:clamp(20px,1.65vw,24px);color:var(--hd);margin-bottom:4px;line-height:1.25}
+.list span{font-size:clamp(17px,1.4vw,21px);color:var(--ink)}
+.grid2{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hl{color:var(--tk);font-weight:700}
+.note{font-size:14px;color:var(--muted)}
+@media(min-width:821px) and (max-height:800px){.c{padding-block:20px;gap:12px}.c h2{font-size:clamp(28px,2.8vw,44px)}.list{gap:10px}.list li{padding:12px 18px}.cmp i{height:38px}.cover .in{gap:14px;padding-block:20px}.cover h1{font-size:clamp(34px,4.2vw,60px)}.cover p{font-size:18px}.logo{padding:10px 14px}}
+@media(max-width:820px){.s{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}.p{padding:20px}.scene{min-height:150px;max-height:220px}.c{justify-content:start;padding:22px 18px}body{font-size:18px}}
+</style>
+<main class="deck" id="deck" tabindex="-1">
+<style>
+.cover{grid-template-columns:minmax(0,55fr) minmax(0,45fr);background:var(--navy);color:#fff}
+.cover .in{padding:clamp(26px,5vw,80px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.logo{background:#fff;border-radius:16px;padding:14px 18px;align-self:flex-start;display:flex}
+.logo img{width:clamp(170px,16vw,240px);height:auto;display:block}
+.cover h1{color:#fff;font-size:clamp(38px,5vw,72px);font-weight:800}
+.cover p{font-size:clamp(18px,1.6vw,22px);color:#d6e4f4;margin:0;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:rgba(20,167,160,.18);border:1px solid rgba(127,214,208,.45);padding:8px 14px;border-radius:99px;font-size:16px;color:#e9fbf9;font-weight:500}
+.cover .art{background:var(--deep);display:flex;align-items:flex-end}
+.cover .art svg{width:100%;height:100%}
+.hint{display:flex;align-items:center;gap:8px;color:var(--teal2);font-size:16px}
+@media(max-width:820px){.cover{grid-template-columns:minmax(0,1fr)}.cover .art{height:220px}}
+@media(min-width:821px) and (max-height:800px){.s.cover .in{gap:12px;padding-block:18px}.s.cover h1{font-size:clamp(32px,3.8vw,54px)}.s.cover p{font-size:17px}.s.cover .logo img{width:180px}.s.cover .chips span{padding:6px 12px;font-size:15px}}
+</style>
+<section class="s cover" aria-label="Capa">
+<div class="in">
+<div class="logo"><img src="logo.png" alt="Hospital Beneficente UNIMAR"></div>
+<h1>Relatório 2026: Infraestrutura e Manutenção</h1>
+<p>A partir de março, foram implementadas melhorias na infraestrutura, nos equipamentos e nos processos de manutenção, com foco em segurança, continuidade operacional, otimização de custos e melhores condições de trabalho e atendimento.</p>
+<div class="chips"><span>Segurança</span><span>Continuidade operacional</span><span>Redução de custos</span><span>Gestão por indicadores</span></div>
+<div class="hint"><svg class="i"><use href="#arrow"/></svg>Arraste para o lado ou use as setas do teclado</div>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 500 560" preserveAspectRatio="xMidYMax slice">
+<rect width="500" height="560" fill="#112B4F"/>
+<circle cx="400" cy="120" r="70" fill="#14A7A0" opacity=".18"/>
+<circle cx="400" cy="120" r="38" fill="#14A7A0" opacity=".35"/>
+<rect x="40" y="250" width="130" height="310" fill="#2B568C"/>
+<rect x="330" y="290" width="140" height="270" fill="#2B568C"/>
+<rect x="140" y="170" width="220" height="390" fill="#E9F1F9"/>
+<rect x="140" y="170" width="220" height="26" fill="#14A7A0"/>
+<g fill="#9FC1E3"><rect x="165" y="220" width="36" height="34" rx="3"/><rect x="232" y="220" width="36" height="34" rx="3"/><rect x="299" y="220" width="36" height="34" rx="3"/><rect x="165" y="280" width="36" height="34" rx="3"/><rect x="232" y="280" width="36" height="34" rx="3"/><rect x="299" y="280" width="36" height="34" rx="3"/><rect x="165" y="340" width="36" height="34" rx="3"/><rect x="232" y="340" width="36" height="34" rx="3"/><rect x="299" y="340" width="36" height="34" rx="3"/><rect x="165" y="400" width="36" height="34" rx="3"/><rect x="299" y="400" width="36" height="34" rx="3"/></g>
+<g fill="#7DA6D3" opacity=".7"><rect x="62" y="280" width="30" height="26"/><rect x="118" y="280" width="30" height="26" opacity="0"/><rect x="62" y="330" width="30" height="26"/><rect x="62" y="380" width="30" height="26"/><rect x="110" y="330" width="30" height="26"/><rect x="110" y="280" width="30" height="26"/><rect x="110" y="380" width="30" height="26"/><rect x="352" y="320" width="30" height="26"/><rect x="408" y="320" width="30" height="26"/><rect x="352" y="370" width="30" height="26"/><rect x="408" y="370" width="30" height="26"/></g>
+<rect x="218" y="466" width="64" height="94" fill="#1A3D6C"/><rect x="249" y="466" width="2" height="94" fill="#9FC1E3"/>
+<g transform="translate(222 96)"><rect width="56" height="56" rx="12" fill="#14A7A0"/><path d="M21 9h14v12h12v14H35v12H21V35H9V21h12z" fill="#fff"/></g>
+<rect x="0" y="548" width="500" height="12" fill="#0B1F3A"/>
+</svg>
+</div>
+</section>
+<style>
+.ppl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:320px}
+.ppl svg{width:100%;height:auto}
+.donut{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px;align-items:center}
+.donut>svg{width:100%;max-width:230px;transform:rotate(-90deg)}
+.leg{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.leg li{display:flex;align-items:center;gap:12px;font-size:clamp(17px,1.4vw,21px)}
+.leg i{width:18px;height:18px;border-radius:5px;flex:none}
+.leg b{font-family:Montserrat,sans-serif;font-size:28px;min-width:1.6ch;color:var(--hd)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.split div{background:var(--card);border-radius:16px;padding:18px 20px}
+.split b{display:block;font-family:Montserrat,sans-serif;font-size:clamp(40px,4vw,58px);color:var(--hd);line-height:1}
+.split span{font-size:clamp(17px,1.4vw,20px)}
+@media(max-width:560px){.donut{grid-template-columns:minmax(0,1fr)}.donut>svg{max-width:180px;margin:auto}}
+</style>
+<section class="s" aria-label="Equipe">
+<div class="p">
+<div class="tag">Nossa equipe</div>
+<div class="kpi">18<small>funcionários na Equipe de Infraestrutura</small></div>
+<div class="scene" style="align-items:center"><div class="ppl" id="ppl" aria-label="18 funcionários: 16 ativos e 2 afastados"></div></div>
+<div class="note" style="color:#cfe0f2">Cada figura é um funcionário · em cinza, os afastados</div>
+</div>
+<div class="c">
+<h2>Uma equipe enxuta que cuida do hospital inteiro</h2>
+<div class="donut">
+<svg viewBox="0 0 42 42" role="img" aria-label="Composição da equipe">
+<circle cx="21" cy="21" r="15.915" fill="none" stroke="var(--line)" stroke-width="7"/>
+<circle cx="21" cy="21" r="15.915" fill="none" stroke="#14A7A0" stroke-width="7" stroke-dasharray="72.22 27.78" stroke-dashoffset="0"/>
+<circle cx="21" cy="21" r="15.915" fill="none" stroke="#9aa8b8" stroke-width="7" stroke-dasharray="5.56 94.44" stroke-dashoffset="-72.22"/>
+<circle cx="21" cy="21" r="15.915" fill="none" stroke="#1A3D6C" stroke-width="7" stroke-dasharray="16.67 83.33" stroke-dashoffset="-77.78"/>
+<circle cx="21" cy="21" r="15.915" fill="none" stroke="#c9d2dc" stroke-width="7" stroke-dasharray="5.55 94.45" stroke-dashoffset="-94.45"/>
+</svg>
+<ul class="leg">
+<li><i style="background:#14A7A0"></i><b>13</b>Manutenção e obra, ativos</li>
+<li><i style="background:#9aa8b8"></i><b>1</b>Manutenção e obra, afastado</li>
+<li><i style="background:#1A3D6C;outline:1px solid #6d8bb3"></i><b>3</b>Administrativo, ativos</li>
+<li><i style="background:#c9d2dc"></i><b>1</b>Administrativo, afastado</li>
+</ul>
+</div>
+<div class="split">
+<div><b>04</b><span>área administrativa (01 afastado)</span></div>
+<div><b>14</b><span>atendimento manutenção e obra (01 afastado)</span></div>
+</div>
+</div>
+</section>
+<style>
+.hub{width:100%;height:100%}
+.hub text{font:600 13px Inter,sans-serif;fill:#fff}
+</style>
+<section class="s" aria-label="Áreas de atuação 1">
+<div class="p">
+<div class="tag">Áreas de atuação · 1 de 2</div>
+<div class="ttl">Seis frentes, uma equipe</div>
+<div class="scene"><svg class="hub" data-on="0,1,2" viewBox="0 0 400 340" role="img" aria-label="Mapa das 6 áreas de atuação"></svg></div>
+</div>
+<div class="c">
+<h2>Os sistemas que mantêm o hospital funcionando</h2>
+<ul class="list">
+<li><svg class="i"><use href="#bolt"/></svg><div><b>Rede elétrica</b><span>Toda a infraestrutura elétrica, cabines de energia e grupos geradores. Cabos de energia, lógica e câmeras. Tomadas, interruptores e iluminação.</span></div></li>
+<li><svg class="i"><use href="#drop"/></svg><div><b>Rede hidráulica</b><span>Caixas d'água, abastecimento, esgoto e águas pluviais. Bombas de água, esgoto e drenagem. Desentupimentos, descargas e vazamentos.</span></div></li>
+<li><svg class="i"><use href="#snow"/></svg><div><b>Refrigeração e climatização</b><span>Split, VRV, centrais, Chillers e Fan Coils. Geladeiras, freezers e câmaras frias. Instalações, preventivas e corretivas.</span></div></li>
+</ul>
+</div>
+</section>
+<section class="s" aria-label="Áreas de atuação 2">
+<div class="p">
+<div class="tag">Áreas de atuação · 2 de 2</div>
+<div class="ttl">Seis frentes, uma equipe</div>
+<div class="scene"><svg class="hub" data-on="3,4,5" viewBox="0 0 400 340" role="img" aria-label="Mapa das 6 áreas de atuação"></svg></div>
+</div>
+<div class="c">
+<h2>Ambientes seguros e equipamentos confiáveis</h2>
+<ul class="list">
+<li><svg class="i"><use href="#saw"/></svg><div><b>Marcenaria</b><span>Mobiliário e peças em MDF, reparos em móveis e estruturas de madeira, adequações nos ambientes.</span></div></li>
+<li><svg class="i"><use href="#build"/></svg><div><b>Obras e reformas</b><span>Fiscalização de obras terceirizadas, pequenas obras feitas pela própria equipe e adequações estruturais.</span></div></li>
+<li><svg class="i"><use href="#wrench"/></svg><div><b>Manutenção geral</b><span>Demandas de todas as áreas, correção de falhas e apoio às equipes assistenciais e administrativas.</span></div></li>
+</ul>
+</div>
+</section>
+<style>
+.cmp{display:grid;gap:12px}
+.cmp div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);align-items:center;gap:14px;font-size:clamp(17px,1.4vw,20px);font-weight:500}
+.cmp i{display:flex;align-items:center;justify-content:flex-end;height:46px;border-radius:10px;background:var(--line);font-style:normal;font-weight:700;padding-right:14px;color:var(--ink);font-size:19px}
+.cmp .n i{background:var(--teal);color:#fff}
+@media(max-width:520px){.cmp div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" aria-label="Usina">
+<div class="p">
+<div class="tag">Usina</div>
+<div class="kpi">50%<small>abaixo do valor orçado anteriormente</small></div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="20" y="70" width="360" height="220" rx="6" fill="#2B568C"/>
+<rect x="20" y="62" width="360" height="16" fill="#E9F1F9"/>
+<g fill="#112B4F"><rect x="50" y="210" width="80" height="80"/><rect x="160" y="190" width="90" height="100"/><rect x="280" y="215" width="70" height="75"/></g>
+<g fill="#7DA6D3"><rect x="62" y="222" width="56" height="8"/><rect x="62" y="240" width="56" height="8"/><rect x="172" y="204" width="66" height="8"/><rect x="172" y="222" width="66" height="8"/><rect x="292" y="228" width="46" height="8"/></g>
+<g transform="translate(110 130)"><circle r="40" fill="#E9F1F9"/><circle r="34" fill="#112B4F"/><g fill="#14A7A0"><path d="M0-4C-8-30 8-32 6-6z"/><path d="M4 0C30-8 32 8 6 6z"/><path d="M0 4C8 30-8 32-6 6z"/><path d="M-4 0C-30 8-32-8-6-6z"/></g><circle r="6" fill="#fff"/></g>
+<g transform="translate(290 130)"><circle r="40" fill="#E9F1F9"/><circle r="34" fill="#112B4F"/><g fill="#14A7A0"><path d="M0-4C-8-30 8-32 6-6z"/><path d="M4 0C30-8 32 8 6 6z"/><path d="M0 4C8 30-8 32-6 6z"/><path d="M-4 0C-30 8-32-8-6-6z"/></g><circle r="6" fill="#fff"/></g>
+<g fill="none" stroke="#7FD6D0" stroke-width="5" stroke-linecap="round"><path d="M95 40q10-12 0-24t0-24"/><path d="M125 40q10-12 0-24t0-24"/><path d="M275 40q10-12 0-24t0-24"/><path d="M305 40q10-12 0-24t0-24"/></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Mais ventilação e conforto térmico, pela metade do preço</h2>
+<ul class="list">
+<li><svg class="i"><use href="#fan"/></svg><div><b>Ventiladores e exaustores instalados</b><span>Reduzem o calor interno nas usinas e melhoram as condições de trabalho.</span></div></li>
+</ul>
+<div class="cmp" aria-label="Custo comparado">
+<div><span>Orçamento anterior</span><i style="width:100%">100%</i></div>
+<div class="n"><span>Solução executada</span><i style="width:50%">50%</i></div>
+</div>
+</div>
+</section>
+<section class="s" aria-label="Ar comprimido e vácuo">
+<div class="p">
+<div class="tag">Central de ar comprimido e central de vácuo</div>
+<div class="ttl">Modelo de locação: custo previsível</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="0" y="270" width="400" height="30" fill="#112B4F"/>
+<g><rect x="40" y="90" width="90" height="180" rx="45" fill="#E9F1F9"/><rect x="40" y="150" width="90" height="10" fill="#14A7A0"/><rect x="72" y="70" width="26" height="22" fill="#9FC1E3"/></g>
+<g><rect x="150" y="90" width="90" height="180" rx="45" fill="#E9F1F9"/><rect x="150" y="150" width="90" height="10" fill="#14A7A0"/><rect x="182" y="70" width="26" height="22" fill="#9FC1E3"/></g>
+<rect x="260" y="180" width="110" height="90" rx="8" fill="#2B568C"/>
+<g fill="#112B4F"><rect x="272" y="194" width="86" height="8"/><rect x="272" y="210" width="86" height="8"/><rect x="272" y="226" width="86" height="8"/></g>
+<path d="M85 70V40h230v140" fill="none" stroke="#7FD6D0" stroke-width="8" stroke-linejoin="round"/>
+<path d="M195 70V40" stroke="#7FD6D0" stroke-width="8"/>
+<g transform="translate(315 90)"><circle r="34" fill="#fff"/><circle r="28" fill="none" stroke="#1A3D6C" stroke-width="3"/><path d="M0 0 16-14" stroke="#14A7A0" stroke-width="5" stroke-linecap="round"/><circle r="5" fill="#1A3D6C"/></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Sem surpresa no custo de manutenção</h2>
+<ul class="list">
+<li><svg class="i"><use href="#check"/></svg><div><b>Locação dos sistemas</b><span>Sem custos adicionais de manutenção e reposição de peças, conforme as condições contratadas.</span></div></li>
+<li><svg class="i"><use href="#chart"/></svg><div><b>Previsibilidade financeira</b><span>Menor exposição a despesas elevadas com preventivas e corretivas, e mais controle da disponibilidade.</span></div></li>
+<li><svg class="i"><use href="#clip"/></svg><div><b>Acompanhamento técnico</b><span>Rotinas de manutenção e relatórios técnicos organizados conforme as exigências aplicáveis.</span></div></li>
+</ul>
+</div>
+</section>
+<section class="s" aria-label="Grupo gerador">
+<div class="p">
+<div class="tag">Grupo gerador principal · Torres A, B e C</div>
+<div class="kpi">24h<small>de atendimento emergencial disponível</small></div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="0" y="270" width="400" height="30" fill="#112B4F"/>
+<rect x="30" y="110" width="300" height="150" rx="10" fill="#E9F1F9"/>
+<rect x="30" y="250" width="300" height="20" fill="#9FC1E3"/>
+<g fill="#7DA6D3"><rect x="50" y="130" width="120" height="10" rx="5"/><rect x="50" y="150" width="120" height="10" rx="5"/><rect x="50" y="170" width="120" height="10" rx="5"/><rect x="50" y="190" width="120" height="10" rx="5"/></g>
+<rect x="200" y="130" width="110" height="100" rx="6" fill="#1A3D6C"/>
+<g fill="#14A7A0"><circle cx="225" cy="155" r="9"/><circle cx="255" cy="155" r="9" fill="#7FD6D0"/></g>
+<rect x="215" y="180" width="80" height="34" rx="4" fill="#112B4F"/><text x="255" y="203" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="18" fill="#7FD6D0">24h</text>
+<rect x="80" y="60" width="26" height="50" fill="#9FC1E3"/>
+<g fill="#c9d9ea" opacity=".6"><circle cx="93" cy="44" r="12"/><circle cx="110" cy="26" r="9"/></g>
+<g transform="translate(355 120)"><circle r="30" fill="#14A7A0"/><path d="m-12 0 8 8 16-18" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Preventiva com a Cummins evitou falhas no gerador</h2>
+<ul class="list">
+<li><svg class="i"><use href="#cal"/></svg><div><b>Manutenção preventiva bimestral</b><span>Visitas técnicas programadas com profissional da Cummins.</span></div></li>
+<li><svg class="i"><use href="#clock"/></svg><div><b>Atendimento emergencial 24 horas</b><span>Disponível para qualquer situação de emergência.</span></div></li>
+<li><svg class="i"><use href="#eye"/></svg><div><b>Falhas identificadas a tempo</b><span>As inspeções encontraram <span class="hl">rachaduras na correia</span> e <span class="hl">queima da bomba de aquecimento</span>, que poderiam comprometer o funcionamento do gerador.</span></div></li>
+</ul>
+</div>
+</section>
+<style>
+.ba{flex:1;display:grid;grid-template-rows:1fr 1fr;gap:12px;min-height:260px}
+.ba figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#112B4F;border:2px dashed rgba(127,214,208,.4)}
+.ba figure svg{width:100%;height:100%;display:block}
+.ba figcaption{position:absolute;left:10px;top:10px;font-size:14px;font-weight:700;padding:4px 10px;border-radius:99px;background:#fff;color:#1A3D6C}
+.ba .dep figcaption{background:#14A7A0;color:#fff}
+@media(max-width:820px){.ba{min-height:300px;grid-template-rows:none;grid-template-columns:1fr 1fr}}
+</style>
+<section class="s" aria-label="Cozinha">
+<div class="p">
+<div class="tag">Cozinha · antes e depois</div>
+<div class="ba">
+<figure><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#16335c"/><rect y="140" width="400" height="30" fill="#0d2240"/><rect x="40" y="70" width="140" height="70" fill="#7DA6D3"/><path d="M30 40h160l-20 30H50z" fill="#9FC1E3"/><g fill="#7FD6D0" opacity=".9"><circle cx="70" cy="58" r="4"/><circle cx="90" cy="50" r="3"/><circle cx="150" cy="56" r="4"/></g><rect x="220" y="40" width="10" height="100" fill="#c9a227"/><g transform="translate(225 110)"><circle r="14" fill="#f2c94c"/><path d="M-8 0h16" stroke="#112B4F" stroke-width="4"/></g><path d="M265 95l22 38h-44z" fill="#f2c94c"/><text x="265" y="128" text-anchor="middle" font-weight="800" font-size="20" fill="#112B4F">!</text><text x="290" y="60" fill="#fff" font-size="13" font-family="Inter" text-anchor="middle">registro no corredor</text></svg><figcaption>Antes</figcaption></figure>
+<figure class="dep"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#16335c"/><rect y="140" width="400" height="30" fill="#0d2240"/><rect x="40" y="70" width="140" height="70" fill="#7DA6D3"/><path d="M30 40h160l-20 30H50z" fill="#E9F1F9"/><rect x="100" y="0" width="20" height="40" fill="#E9F1F9"/><rect x="330" y="40" width="40" height="100" rx="4" fill="#2B568C"/><rect x="345" y="20" width="10" height="40" fill="#14A7A0"/><g transform="translate(350 90)"><circle r="12" fill="#14A7A0"/></g><text x="200" y="110" fill="#7FD6D0" font-size="13" font-family="Inter" font-weight="600">corredor livre</text><g transform="translate(250 60)"><circle r="16" fill="#14A7A0"/><path d="m-7 0 5 5 9-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg><figcaption>Depois</figcaption></figure>
+</div>
+<div class="note" style="color:#cfe0f2">Ilustração · espaço reservado para foto real</div>
+</div>
+<div class="c">
+<h2>Risco de incêndio e de queda eliminados</h2>
+<ul class="list">
+<li><svg class="i"><use href="#shield"/></svg><div><b>Gás GLP mais seguro</b><span>O registro de gás saiu do corredor de trabalho, reduzindo a exposição a risco de incêndio e de queda de colaborador.</span></div></li>
+<li><svg class="i"><use href="#drop"/></svg><div><b>Fim das infiltrações</b><span>Vedação dos dutos que causavam infiltração no teto.</span></div></li>
+<li><svg class="i"><use href="#fan"/></svg><div><b>Coifa e exaustão corrigidas</b><span>Eliminado o vazamento de água com a exaustão ligada, que ameaçava a segurança alimentar e o ambiente da cozinha.</span></div></li>
+</ul>
+</div>
+</section>
+<style>
+.beds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.beds span{background:var(--teal);color:#fff;font-weight:700;border-radius:10px;padding:6px 12px;font-size:17px}
+</style>
+<section class="s" aria-label="UTI C">
+<div class="p">
+<div class="tag">UTI C · tubulação de esgoto da hemodiálise</div>
+<div class="ba">
+<figure><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#16335c"/><rect x="40" y="60" width="150" height="40" rx="6" fill="#E9F1F9"/><rect x="40" y="100" width="10" height="40" fill="#9FC1E3"/><rect x="180" y="100" width="10" height="40" fill="#9FC1E3"/><rect x="220" y="40" width="50" height="80" rx="6" fill="#7DA6D3"/><rect x="230" y="52" width="30" height="20" fill="#112B4F"/><path d="M245 120v25h140" stroke="#8a7f6a" stroke-width="12" fill="none"/><g fill="#b59f6b"><path d="M300 152c-4 8-4 12 0 14 4-2 4-6 0-14z"/><path d="M330 152c-4 8-4 12 0 14 4-2 4-6 0-14z"/></g><path d="M300 115l14 24h-28z" fill="#f2c94c"/><text x="300" y="135" text-anchor="middle" font-weight="800" font-size="16" fill="#112B4F">!</text></svg><figcaption>Antes</figcaption></figure>
+<figure class="dep"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#16335c"/><rect x="40" y="60" width="150" height="40" rx="6" fill="#E9F1F9"/><rect x="40" y="100" width="10" height="40" fill="#9FC1E3"/><rect x="180" y="100" width="10" height="40" fill="#9FC1E3"/><rect x="220" y="40" width="50" height="80" rx="6" fill="#7DA6D3"/><rect x="230" y="52" width="30" height="20" fill="#14A7A0"/><path d="M245 120v25h140" stroke="#E9F1F9" stroke-width="12" fill="none"/><g transform="translate(330 95)"><circle r="18" fill="#14A7A0"/><path d="m-8 0 6 6 10-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg><figcaption>Depois</figcaption></figure>
+</div>
+<div class="note" style="color:#cfe0f2">Ilustração · espaço reservado para foto real</div>
+</div>
+<div class="c">
+<h2>Hemodiálise funcionando, sem alarmes nem risco de contaminação</h2>
+<ul class="list">
+<li><svg class="i"><use href="#drop"/></svg><div><b>Tubulação de esgoto refeita</b><span>A tubulação antiga vazava e devolvia esgoto ao ponto de tratamento da hemodiálise, disparando alarmes que impediam o procedimento.</span>
+<div class="beds" aria-label="Leitos atendidos"><span>Leito 21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span></div></div></li>
+<li><svg class="i"><use href="#snow"/></svg><div><b>Ar dos isolamentos recuperado por menos de R$ 3.000</b><span>Equipamentos dados como sem conserto voltaram a funcionar, evitando uma substituição bem mais cara.</span></div></li>
+</ul>
+</div>
+</section>
+<section class="s" aria-label="Lavanderia">
+<div class="p">
+<div class="tag">Lavanderia</div>
+<div class="ttl">Mais resistência, higiene e praticidade</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="0" y="250" width="400" height="50" fill="#112B4F"/>
+<g fill="#14A7A0"><rect x="30" y="262" width="120" height="6" rx="3"/><rect x="30" y="274" width="120" height="6" rx="3"/><rect x="30" y="286" width="120" height="6" rx="3"/></g>
+<rect x="30" y="80" width="150" height="170" rx="12" fill="#E9F1F9"/>
+<rect x="30" y="80" width="150" height="34" rx="12" fill="#9FC1E3"/>
+<circle cx="105" cy="180" r="50" fill="#1A3D6C"/><circle cx="105" cy="180" r="36" fill="#7FD6D0" opacity=".55"/><path d="M75 190q30-20 60 0" fill="none" stroke="#fff" stroke-width="5"/>
+<g transform="translate(220 150)"><rect width="140" height="80" rx="8" fill="#c8d4e0"/><rect x="0" y="0" width="140" height="12" rx="6" fill="#e9f0f6"/><path d="M140 10l20-30" stroke="#c8d4e0" stroke-width="8" stroke-linecap="round"/><circle cx="20" cy="94" r="12" fill="#112B4F"/><circle cx="120" cy="94" r="12" fill="#112B4F"/><rect x="18" y="22" width="104" height="44" rx="6" fill="#E9F1F9"/></g>
+<rect x="236" y="120" width="40" height="30" rx="6" fill="#7DA6D3"/><rect x="284" y="126" width="46" height="24" rx="6" fill="#14A7A0"/>
+</svg></div>
+</div>
+<div class="c">
+<h2>Lavanderia mais segura e confortável</h2>
+<ul class="list">
+<li><svg class="i"><use href="#shield"/></svg><div><b>Grelhas reforçadas</b><span>Troca das grelhas danificadas por modelos reforçados: mais resistência, durabilidade e segurança.</span></div></li>
+<li><svg class="i"><use href="#build"/></svg><div><b>Ambientes revitalizados</b><span>Pintura dos banheiros e da área suja, com melhor conservação, higiene e conforto para os funcionários.</span></div></li>
+<li><svg class="i"><use href="#cart"/></svg><div><b>Carrinho em aço inoxidável</b><span>Feito pela equipe para apoiar as atividades diárias.</span></div></li>
+</ul>
+</div>
+</section>
+<section class="s" aria-label="Acolhimento">
+<div class="p">
+<div class="tag">Acolhimento</div>
+<div class="kpi">70%<small>mais barato que os orçamentos de mobiliário</small></div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="0" y="260" width="400" height="40" fill="#112B4F"/>
+<rect x="40" y="30" width="200" height="56" rx="10" fill="#E9F1F9"/><g fill="#7DA6D3"><rect x="56" y="62" width="168" height="6" rx="3"/></g><path d="M80 96q10 14 0 28M140 96q10 14 0 28M200 96q10 14 0 28" stroke="#7FD6D0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="20" y="170" width="220" height="90" rx="8" fill="#2B568C"/><rect x="20" y="160" width="220" height="16" rx="4" fill="#E9F1F9"/>
+<g transform="translate(270 110)"><rect width="110" height="150" rx="6" fill="#d8b98a"/><rect x="8" y="8" width="45" height="64" rx="3" fill="#e8cfa6"/><rect x="57" y="8" width="45" height="64" rx="3" fill="#e8cfa6"/><rect x="8" y="78" width="45" height="64" rx="3" fill="#e8cfa6"/><rect x="57" y="78" width="45" height="64" rx="3" fill="#e8cfa6"/><g fill="#8a6a3d"><rect x="44" y="36" width="4" height="10"/><rect x="62" y="36" width="4" height="10"/><rect x="44" y="106" width="4" height="10"/><rect x="62" y="106" width="4" height="10"/></g></g>
+<g transform="translate(325 70)"><rect x="-44" y="-22" width="88" height="34" rx="17" fill="#14A7A0"/><text y="1" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="18" fill="#fff">−70%</text></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Climatização reativada e móveis por uma fração do custo</h2>
+<ul class="list">
+<li><svg class="i"><use href="#snow"/></svg><div><b>Ar-condicionado central de volta</b><span>Estava inoperante, com peças removidas, queimadas ou danificadas, e foi reativado.</span></div></li>
+<li><svg class="i"><use href="#saw"/></svg><div><b>Armários para pacientes e recepção médica</b><span>Aquisição ou confecção com custo 70% inferior aos orçamentos.</span></div></li>
+<li><svg class="i"><use href="#build"/></svg><div><b>Parede fechada em MDF</b><span>Mais organização e funcionalidade para o ambiente.</span></div></li>
+</ul>
+<div class="cmp" aria-label="Custo dos armários comparado">
+<div><span>Orçamentos</span><i style="width:100%">100%</i></div>
+<div class="n"><span>Custo realizado</span><i style="width:30%">30%</i></div>
+</div>
+</div>
+</section>
+<style>
+.ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+.ops div{background:var(--card);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;font-size:clamp(17px,1.4vw,20px);font-weight:500}
+.ops svg{width:26px;height:26px;color:var(--tk)}
+.btu{display:inline-flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:14px;padding:12px 18px;font-weight:600;align-self:flex-start;font-size:19px}
+.btu svg{width:28px;height:28px;color:var(--teal2)}
+.btu b{font-family:Montserrat,sans-serif;font-size:30px;color:#fff}
+</style>
+<section class="s" aria-label="Centro cirúrgico sala 08 e 09">
+<div class="p">
+<div class="tag">Centro cirúrgico · Sala 08/09 · antes e depois</div>
+<div class="ba">
+<figure><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#16335c"/><g stroke="#3d5f8c" stroke-width="2"><path d="M0 30h400M80 0v30M160 0v30M240 0v30M320 0v30"/></g><rect y="130" width="400" height="40" fill="#4b6d8f"/><g fill="#3a5a7c"><circle cx="70" cy="150" r="10"/><circle cx="250" cy="145" r="8"/></g><rect x="140" y="85" width="120" height="16" rx="4" fill="#9FC1E3"/><rect x="190" y="101" width="20" height="30" fill="#7DA6D3"/><rect x="320" y="50" width="60" height="80" fill="#2B568C"/><circle cx="200" cy="44" r="14" fill="#9FC1E3"/></svg><figcaption>Antes</figcaption></figure>
+<figure class="dep"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="170" fill="#1e3f6b"/><rect width="400" height="22" fill="#E9F1F9"/><rect y="130" width="400" height="40" fill="#cfdeee"/><g stroke="#b5c8dc" stroke-width="1.5"><path d="M0 150h400M60 130v40M140 130v40M220 130v40M300 130v40"/></g><rect x="130" y="82" width="140" height="18" rx="6" fill="#E9F1F9"/><rect x="190" y="100" width="20" height="30" fill="#9FC1E3"/><path d="M200 22v20" stroke="#fff" stroke-width="4"/><ellipse cx="200" cy="50" rx="34" ry="12" fill="#fff"/><ellipse cx="200" cy="53" rx="22" ry="6" fill="#7FD6D0"/><rect x="300" y="44" width="46" height="86" fill="#7DA6D3"/><rect x="346" y="44" width="46" height="86" fill="#9FC1E3"/><path d="M330 88h30" stroke="#14A7A0" stroke-width="4" stroke-linecap="round"/><rect x="20" y="40" width="50" height="90" rx="6" fill="#E9F1F9"/><rect x="26" y="50" width="38" height="8" fill="#14A7A0"/><rect x="80" y="100" width="50" height="30" fill="#8d99a6"/></svg><figcaption>Depois</figcaption></figure>
+</div>
+<div class="note" style="color:#cfe0f2">Ilustração · espaço reservado para foto real</div>
+</div>
+<div class="c">
+<h2>Sala 08/09 reformada e ampliada</h2>
+<div class="ops">
+<div><svg class="i"><use href="#check"/></svg>Manta trocada por porcelanato</div>
+<div><svg class="i"><use href="#check"/></svg>Forro removível trocado por drywall</div>
+<div><svg class="i"><use href="#check"/></svg>Pintura epóxi e ampliação da sala</div>
+<div><svg class="i"><use href="#check"/></svg>Rede de gases e elétrica remanejadas</div>
+<div><svg class="i"><use href="#check"/></svg>Bancadas de granito</div>
+<div><svg class="i"><use href="#check"/></svg>Porta de correr automatizada</div>
+<div><svg class="i"><use href="#check"/></svg>Nova iluminação e bate-maca</div>
+<div><svg class="i"><use href="#check"/></svg>Preventiva em toda a rede de gases</div>
+</div>
+<div class="btu"><svg class="i"><use href="#snow"/></svg>Ar-condicionado piso-teto <b>60.000 BTUs</b></div>
+</div>
+</section>
+<section class="s" aria-label="Centro cirúrgico sala 11">
+<div class="p">
+<div class="tag">Centro cirúrgico · Sala 11</div>
+<div class="kpi">Sala 11<small>refeita do contrapiso ao forro</small></div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect width="400" height="300" fill="#1e3f6b"/>
+<rect width="400" height="40" fill="#E9F1F9"/>
+<rect y="230" width="400" height="70" fill="#cfdeee"/>
+<g stroke="#b5c8dc" stroke-width="2"><path d="M0 262h400M70 230v70M160 230v70M250 230v70M340 230v70"/></g>
+<path d="M200 40v46" stroke="#fff" stroke-width="6"/><ellipse cx="200" cy="96" rx="64" ry="20" fill="#fff"/><ellipse cx="200" cy="101" rx="42" ry="10" fill="#7FD6D0"/>
+<path d="M200 120 140 230M200 120l60 110" stroke="#7FD6D0" stroke-width="1.5" opacity=".35"/>
+<rect x="120" y="170" width="160" height="22" rx="8" fill="#E9F1F9"/><rect x="188" y="192" width="24" height="38" fill="#9FC1E3"/>
+<rect x="20" y="90" width="64" height="140" rx="8" fill="#E9F1F9"/><rect x="28" y="104" width="48" height="10" fill="#14A7A0"/><g fill="#9FC1E3"><rect x="28" y="124" width="48" height="4"/><rect x="28" y="134" width="48" height="4"/></g>
+<rect x="310" y="80" width="40" height="150" fill="#7DA6D3"/><rect x="350" y="80" width="40" height="150" fill="#9FC1E3"/><path d="M330 154h40" stroke="#14A7A0" stroke-width="5" stroke-linecap="round"/>
+</svg></div>
+</div>
+<div class="c">
+<h2>Sala 11 renovada do piso ao forro</h2>
+<div class="ops">
+<div><svg class="i"><use href="#check"/></svg>Manta trocada por porcelanato</div>
+<div><svg class="i"><use href="#check"/></svg>Todo o contrapiso retirado e refeito</div>
+<div><svg class="i"><use href="#check"/></svg>Forro removível trocado por drywall</div>
+<div><svg class="i"><use href="#check"/></svg>Pintura epóxi</div>
+<div><svg class="i"><use href="#check"/></svg>Porta automatizada</div>
+<div><svg class="i"><use href="#check"/></svg>Nova iluminação e bate-maca</div>
+<div><svg class="i"><use href="#check"/></svg>Preventiva em toda a rede de gases</div>
+</div>
+<div class="btu"><svg class="i"><use href="#snow"/></svg>Ar-condicionado piso-teto <b>48.000 BTUs</b></div>
+</div>
+</section>
+<section class="s" aria-label="Indicadores">
+<div class="p">
+<div class="tag">Gestão e controle operacional</div>
+<div class="ttl">Decisões baseadas em indicadores</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="20" y="30" width="360" height="220" rx="14" fill="#E9F1F9"/>
+<rect x="20" y="30" width="360" height="30" rx="14" fill="#9FC1E3"/><g fill="#1A3D6C"><circle cx="42" cy="45" r="5"/><circle cx="60" cy="45" r="5"/></g>
+<g fill="#1A3D6C"><rect x="50" y="170" width="26" height="60" rx="4"/><rect x="88" y="140" width="26" height="90" rx="4"/><rect x="126" y="155" width="26" height="75" rx="4"/><rect x="164" y="110" width="26" height="120" rx="4"/></g>
+<rect x="164" y="110" width="26" height="120" rx="4" fill="#14A7A0"/>
+<g transform="translate(290 155)"><circle r="52" fill="none" stroke="#c9d9ea" stroke-width="20"/><circle r="52" fill="none" stroke="#14A7A0" stroke-width="20" stroke-dasharray="210 330" transform="rotate(-90)"/><circle r="52" fill="none" stroke="#1A3D6C" stroke-width="20" stroke-dasharray="80 330" stroke-dashoffset="-210" transform="rotate(-90)"/></g>
+<path d="M50 95l40-14 40 8 40-22 40 6" fill="none" stroke="#14A7A0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="262" width="360" height="8" rx="4" fill="#2B568C"/>
+</svg></div>
+<div class="note" style="color:#cfe0f2">Ilustração de painel, sem dados reais</div>
+</div>
+<div class="c">
+<h2>Indicadores que mostram como a equipe trabalha</h2>
+<ul class="list grid2">
+<li><svg class="i"><use href="#clip"/></svg><div><b>Ordens de serviço atendidas</b><span>Solicitações recebidas e concluídas: produtividade e capacidade de resposta.</span></div></li>
+<li><svg class="i"><use href="#wrench"/></svg><div><b>Corretiva x preventiva</b><span>Proporção entre as intervenções, para planejar e reduzir falhas.</span></div></li>
+<li><svg class="i"><use href="#clock"/></svg><div><b>Tempo produtivo x ocioso</b><span>Redistribui a demanda sem sobrecarregar ninguém.</span></div></li>
+<li><svg class="i"><use href="#snow"/></svg><div><b>Mapa dos ar-condicionados</b><span>Equipamentos mapeados e cronograma de limpeza e desinfecção.</span></div></li>
+</ul>
+</div>
+</section>
+<section class="s" aria-label="Gases e insumos">
+<div class="p">
+<div class="tag">Gestão e controle operacional</div>
+<div class="ttl">Gases e insumos sob controle</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true" font-family="Montserrat" font-weight="800" text-anchor="middle">
+<rect x="0" y="270" width="400" height="30" fill="#112B4F"/>
+<g><rect x="24" y="90" width="62" height="180" rx="28" fill="#E9F1F9"/><rect x="40" y="70" width="30" height="24" fill="#9FC1E3"/><rect x="24" y="130" width="62" height="12" fill="#14A7A0"/><text x="55" y="200" font-size="22" fill="#1A3D6C">O₂</text></g>
+<g><rect x="100" y="120" width="56" height="150" rx="26" fill="#9FC1E3"/><rect x="114" y="102" width="28" height="22" fill="#E9F1F9"/><text x="128" y="210" font-size="17" fill="#1A3D6C">N₂O</text></g>
+<g><rect x="170" y="120" width="56" height="150" rx="26" fill="#7DA6D3"/><rect x="184" y="102" width="28" height="22" fill="#E9F1F9"/><text x="198" y="210" font-size="17" fill="#fff">CO₂</text></g>
+<g><rect x="240" y="120" width="56" height="150" rx="26" fill="#2B568C"/><rect x="254" y="102" width="28" height="22" fill="#9FC1E3"/><text x="268" y="210" font-size="17" fill="#fff">N₂</text></g>
+<g><rect x="310" y="150" width="70" height="120" rx="32" fill="#14A7A0"/><rect x="332" y="132" width="26" height="22" fill="#E9F1F9"/><text x="345" y="222" font-size="17" fill="#fff">GLP</text></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Cada cilindro e cada filtro acompanhados</h2>
+<ul class="list">
+<li><svg class="i"><use href="#flame"/></svg><div><b>GLP</b><span>Consumo e custos mensais e anuais, separando cozinha e aquecedores.</span></div></li>
+<li><svg class="i"><use href="#cyl"/></svg><div><b>Oxigênio</b><span>Cilindros de 10 m³ enviados às UPAs e cilindros tipo G: movimentação, consumo e estoque.</span></div></li>
+<li><svg class="i"><use href="#chart"/></svg><div><b>Óxido nítrico, óxido nitroso, CO₂ e nitrogênio</b><span>Consumo, compras e custos mensais e anuais, por produto.</span></div></li>
+<li><svg class="i"><use href="#tap"/></svg><div><b>Bebedouros</b><span>Troca semestral do filtro com comprovação, cronograma, POP e etiqueta com a data.</span></div></li>
+</ul>
+</div>
+</section>
+<style>
+.stock{display:flex;align-items:flex-end;gap:clamp(20px,5vw,60px);height:200px;padding:0 8px;border-bottom:3px solid var(--line)}
+.stock div{flex:1;max-width:170px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;height:100%;font-size:19px;font-weight:600;color:var(--muted)}
+.stock i{display:block;width:100%;border-radius:12px 12px 0 0;background:var(--line)}
+.stock .n i{background:var(--teal)}
+.stock b{font-family:Montserrat,sans-serif;color:var(--hd);font-size:28px}
+</style>
+<section class="s" aria-label="Estoque e compras">
+<div class="p">
+<div class="tag">Estoque e compras</div>
+<div class="kpi">−60%<small>quase 60% a menos em volume e custo do estoque</small></div>
+<div class="scene"><svg viewBox="0 0 400 280" aria-hidden="true">
+<g fill="#E9F1F9"><rect x="30" y="20" width="10" height="250"/><rect x="360" y="20" width="10" height="250"/><rect x="30" y="90" width="340" height="8"/><rect x="30" y="170" width="340" height="8"/><rect x="30" y="250" width="340" height="8"/></g>
+<g fill="#14A7A0"><rect x="60" y="50" width="50" height="40" rx="4"/><rect x="120" y="58" width="40" height="32" rx="4"/><rect x="60" y="130" width="60" height="40" rx="4"/><rect x="60" y="214" width="46" height="36" rx="4"/></g>
+<g fill="#7FD6D0"><rect x="170" y="62" width="30" height="28" rx="4"/><rect x="130" y="140" width="34" height="30" rx="4"/></g>
+<g fill="none" stroke="#7DA6D3" stroke-width="2" stroke-dasharray="6 5"><rect x="220" y="50" width="120" height="40" rx="4"/><rect x="180" y="130" width="160" height="40" rx="4"/><rect x="120" y="214" width="220" height="36" rx="4"/></g>
+<g fill="#cfe0f2" font-family="Inter" font-size="13" text-anchor="middle"><text x="280" y="75">espaço livre</text><text x="260" y="155">espaço livre</text><text x="230" y="237">espaço livre</text></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Estoque menor, organizado e sem compras de urgência</h2>
+<div class="stock" aria-label="Volume e custo do estoque">
+<div><b>100%</b><i style="height:78%"></i>Antes</div>
+<div class="n"><b>≈40%</b><i style="height:31%"></i>Hoje</div>
+</div>
+<ul class="list">
+<li><svg class="i"><use href="#box"/></svg><div><b>Estoque organizado e identificado</b><span>Menos compras de urgência.</span></div></li>
+<li><svg class="i"><use href="#build"/></svg><div><b>Grupos de Reformas/Obras</b><span>Criados para mapear o custo de cada obra.</span></div></li>
+</ul>
+</div>
+</section>
+<style>
+.gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+.gauges div{background:var(--card);border-radius:16px;padding:16px;text-align:center}
+.gauges svg{width:100%;max-width:180px}
+.gauges b{display:block;font-family:Montserrat,sans-serif;font-size:34px;color:var(--hd);margin-top:-34px}
+.gauges span{font-size:18px;font-weight:600}
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.wins div{display:flex;gap:12px;align-items:flex-start;font-size:clamp(17px,1.35vw,20px);background:var(--card);border-radius:14px;padding:14px 16px}
+.wins svg{width:28px;height:28px;color:var(--tk)}
+</style>
+<section class="s" aria-label="Resultados">
+<div class="p">
+<div class="tag">Resultados e benefícios alcançados</div>
+<div class="ttl">Mais entregas, gastando bem menos que o orçado</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="20" y="270" width="360" height="8" rx="4" fill="#E9F1F9"/>
+<g fill="#2B568C"><rect x="50" y="200" width="60" height="70" rx="6"/><rect x="130" y="160" width="60" height="110" rx="6"/><rect x="210" y="120" width="60" height="150" rx="6"/></g>
+<rect x="290" y="70" width="60" height="200" rx="6" fill="#14A7A0"/>
+<path d="M60 180 150 140l80-40 90-60" fill="none" stroke="#7FD6D0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 30l26 8-8 26" fill="none" stroke="#7FD6D0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+</div>
+<div class="c">
+<h2>Economia comprovada nas principais entregas</h2>
+<div class="gauges" id="gauges"></div>
+<div class="wins">
+<div><svg class="i"><use href="#snow"/></svg>Climatização dada como sem reparo foi recuperada, a da UTI C por menos de R$ 3.000</div>
+<div><svg class="i"><use href="#shield"/></svg>Risco no gás GLP corrigido e falhas no gerador encontradas a tempo</div>
+<div><svg class="i"><use href="#bed"/></svg>Esgoto da UTI C corrigido, hemodiálise funcionando</div>
+<div><svg class="i"><use href="#chart"/></svg>Indicadores de OS, manutenção, insumos e custos implantados</div>
+</div>
+</div>
+</section>
+<style>
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;margin-bottom:6px}
+.tl::before{content:"";position:absolute;left:12px;right:12px;top:11px;height:4px;background:var(--line);border-radius:4px}
+.tl div{position:relative;padding-top:30px;font-size:16px;color:var(--muted);padding-right:8px}
+.tl div::before{content:"";position:absolute;left:4px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--navy);border:4px solid var(--bg)}
+.tl .on::before{background:var(--teal)}
+.tl b{display:block;font-family:Montserrat,sans-serif;color:var(--hd);font-size:18px}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.road div{background:var(--card);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.road b{font-weight:700;font-size:clamp(19px,1.5vw,22px);color:var(--hd);line-height:1.25}
+.road span{font-size:clamp(16px,1.3vw,19px)}
+.road em{font-style:normal;font-size:15px;font-weight:700;color:var(--tk);margin-top:auto}
+@media(max-width:560px){.tl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.tl::before{display:none}}
+</style>
+<section class="s" aria-label="Melhorias a médio e longo prazo">
+<div class="p">
+<div class="tag">Próximos passos</div>
+<div class="ttl">Melhorias a médio e longo prazo</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<path d="M20 130 200 30l180 100z" fill="#2B568C"/>
+<rect x="50" y="130" width="300" height="160" fill="#E9F1F9"/>
+<rect x="40" y="126" width="320" height="12" rx="6" fill="#14A7A0"/>
+<rect x="352" y="132" width="10" height="150" fill="#14A7A0"/>
+<g fill="#9FC1E3"><rect x="80" y="170" width="60" height="50" rx="4"/><rect x="170" y="170" width="60" height="50" rx="4"/><rect x="260" y="170" width="60" height="50" rx="4"/></g>
+<g fill="#7FD6D0"><path d="M90 8c-5 10-5 14 0 16 5-2 5-6 0-16z"/><path d="M140 0c-5 10-5 14 0 16 5-2 5-6 0-16z"/><path d="M300 10c-5 10-5 14 0 16 5-2 5-6 0-16z"/><path d="M340 40c-5 10-5 14 0 16 5-2 5-6 0-16z"/></g>
+<g transform="translate(357 296)"><ellipse rx="22" ry="5" fill="#7FD6D0" opacity=".6"/></g>
+</svg></div>
+</div>
+<div class="c">
+<div class="tl" aria-label="Linha do tempo">
+<div class="on"><b>Mar/2026</b>início das melhorias</div>
+<div class="on"><b>2026</b>entregas deste relatório</div>
+<div><b>Médio prazo</b>itens abaixo</div>
+<div><b>2027</b>Sistema de Rondas</div>
+</div>
+<div class="road">
+<div><b>Fim dos vazamentos de calhas e rufos</b><span>Substituir e vedar corretamente.</span><em>Custo: calheiros</em></div>
+<div><b>Troca dos forros manchados</b><span>Depois de eliminar os vazamentos.</span><em>Custo: material</em></div>
+<div><b>Cronograma de preventivas</b><span>Assistencial, UTIs e Centro Cirúrgico: mais preventivas, menos corretivas.</span><em>Custo: aumento de material</em></div>
+<div><b>Pisos danificados por empilhadeiras</b><span>Avaliar qual piso usar e como fazer.</span><em>Desafio: piso original fora de linha e de outro tamanho</em></div>
+<div><b>Padronização dos insumos</b><span>Mais qualidade e produtos com mais de 2 fornecedores.</span><em>Ganho: redução de custo</em></div>
+<div><b>Preventiva no gerador da Torre D</b><span>Hoje com a Sistel, sem a mesma qualidade de atendimento.</span><em>Ação: incluir no plano</em></div>
+</div>
+</div>
+</section>
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.flow div{background:var(--card);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-12px;top:38px;width:12px;height:4px;background:var(--teal)}
+.flow svg{width:52px;height:52px;padding:12px;border-radius:14px;background:var(--navy);color:#fff}
+.flow b{font-weight:700;font-size:clamp(19px,1.5vw,22px);color:var(--hd)}
+.flow span{font-size:clamp(16px,1.3vw,19px)}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow div::after{display:none}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" aria-label="Sistema de rondas 2027">
+<div class="p">
+<div class="tag">Previsto para 2027</div>
+<div class="ttl">Sistema de Rondas e Inspeções</div>
+<div class="scene"><svg viewBox="0 0 400 300" aria-hidden="true">
+<rect x="20" y="20" width="360" height="260" rx="14" fill="#2B568C"/>
+<g fill="#1A3D6C"><rect x="40" y="40" width="100" height="80" rx="6"/><rect x="150" y="40" width="100" height="80" rx="6"/><rect x="260" y="40" width="100" height="80" rx="6"/><rect x="40" y="180" width="100" height="80" rx="6"/><rect x="150" y="180" width="100" height="80" rx="6"/><rect x="260" y="180" width="100" height="80" rx="6"/></g>
+<g fill="#cfe0f2" font-family="Inter" font-size="13" text-anchor="middle"><text x="90" y="85">UTI</text><text x="200" y="85">Centro cir.</text><text x="310" y="85">Cozinha</text><text x="90" y="225">Lavanderia</text><text x="200" y="225">Acolhimento</text><text x="310" y="225">Usina</text></g>
+<path d="M60 150h280" stroke="#7FD6D0" stroke-width="4" stroke-dasharray="10 8" fill="none"/>
+<g fill="#14A7A0"><circle cx="90" cy="150" r="10"/><circle cx="200" cy="150" r="10"/><circle cx="310" cy="150" r="10"/></g>
+<g fill="#fff"><path d="M86 150l3 3 6-6" stroke="#fff" stroke-width="3" fill="none"/></g>
+<g transform="translate(330 110)"><rect x="-22" y="-28" width="44" height="56" rx="6" fill="#E9F1F9"/><rect x="-10" y="-34" width="20" height="10" rx="3" fill="#14A7A0"/><path d="M-12-8h24M-12 4h24M-12 16h14" stroke="#1A3D6C" stroke-width="3"/></g>
+</svg></div>
+</div>
+<div class="c">
+<h2>Encontrar a falha antes que ela vire problema</h2>
+<div class="flow">
+<div><svg class="i"><use href="#cal"/></svg><b>Cronograma mensal</b><span>Definido antes, para que todos os setores sejam contemplados.</span></div>
+<div><svg class="i"><use href="#eye"/></svg><b>Ronda do supervisor</b><span>Percorre todas as áreas verificando as condições de funcionamento.</span></div>
+<div><svg class="i"><use href="#clip"/></svg><b>Registro</b><span>Irregularidades e não conformidades são registradas.</span></div>
+<div><svg class="i"><use href="#wrench"/></svg><b>Providências</b><span>Encaminhamento para correção e para o plano de preventivas e corretivas.</span></div>
+</div>
+<p class="lead">Resultado esperado: menos falhas e mais segurança para pacientes, colaboradores e visitantes.</p>
+</div>
+</section>
+<section class="s cover" aria-label="Considerações finais">
+<div class="in">
+<div class="logo"><img src="logo.png" alt="Hospital Beneficente UNIMAR"></div>
+<h1>Prevenir mais, gastar melhor</h1>
+<p>As melhorias reforçam o compromisso da equipe de manutenção e infraestrutura com a segurança, a eficiência operacional, a qualidade dos serviços e o uso responsável dos recursos financeiros.</p>
+<p>Além de resolver problemas existentes, as iniciativas ampliam a prevenção de falhas, melhoram o planejamento das intervenções e dão mais confiabilidade aos sistemas e equipamentos essenciais da instituição.</p>
+<div class="chips"><span>Obrigado!</span></div>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 500 560" preserveAspectRatio="xMidYMid slice">
+<rect width="500" height="560" fill="#112B4F"/>
+<circle cx="250" cy="280" r="190" fill="none" stroke="#14A7A0" stroke-opacity=".25" stroke-width="40"/>
+<circle cx="250" cy="280" r="120" fill="#14A7A0" opacity=".2"/>
+<g transform="translate(190 220)"><rect width="120" height="120" rx="26" fill="#14A7A0"/><path d="M46 22h28v24h24v28H74v24H46V74H22V46h24z" fill="#fff"/></g>
+</svg>
+</div>
+</section>
+</main>
+<style>
+.nav{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;gap:14px;padding:0 max(16px,3vw);background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:5}
+.nav button{width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--hd);display:grid;place-items:center;cursor:pointer;font-size:22px}
+.nav button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav .prev svg{transform:rotate(180deg)}
+.bar{flex:1;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:5%;background:var(--teal);transition:width .3s}
+#n{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;min-width:4.5em;text-align:center;color:var(--hd)}
+</style>
+<nav class="nav" aria-label="Navegação dos slides">
+<button class="prev" id="prev" aria-label="Slide anterior"><svg class="i"><use href="#arrow"/></svg></button>
+<div class="bar"><i id="bar"></i></div>
+<span id="n">1 / 20</span>
+<button id="next" aria-label="Próximo slide"><svg class="i"><use href="#arrow"/></svg></button>
+</nav>
+<script>
+{
+// Figuras da equipe: 13 manutenção ativos, 1 afastado, 3 adm ativos, 1 afastado
+const cols = [...Array(13).fill('#14A7A0'), '#8fa3b8', ...Array(3).fill('#ffffff'), '#8fa3b8'];
+const fig = c => `<svg viewBox="0 0 24 36" aria-hidden="true"><circle cx="12" cy="7" r="6" fill="${c}"/><path d="M2 36V22a10 10 0 0 1 20 0v14z" fill="${c}"/></svg>`;
+document.getElementById('ppl').innerHTML = cols.map(fig).join('');
+// Mapa das 6 áreas
+const areas = ['Rede elétrica','Rede hidráulica','Climatização','Marcenaria','Obras e reformas','Manutenção geral'];
+for (const svg of document.querySelectorAll('svg.hub')) {
+const on = svg.dataset.on.split(',').map(Number);
+const cx = 200, cy = 170, R = 120;
+let s = '';
+areas.forEach((a, i) => {
+const ang = -Math.PI / 2 + i * Math.PI / 3, x = cx + R * Math.cos(ang), y = cy + R * Math.sin(ang);
+const act = on.includes(i);
+s += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${act ? '#14A7A0' : '#2B568C'}" stroke-width="${act ? 4 : 2}"/>`;
+s += `<g transform="translate(${x} ${y})"><rect x="-62" y="-20" width="124" height="40" rx="20" fill="${act ? '#14A7A0' : '#2B568C'}"/><text text-anchor="middle" y="5">${a}</text></g>`;
+});
+s += `<circle cx="${cx}" cy="${cy}" r="46" fill="#fff"/><g transform="translate(${cx - 18} ${cy - 18})"><rect width="36" height="36" rx="8" fill="#14A7A0"/><path d="M13 6h10v7h7v10h-7v7H13v-7H6V13h7z" fill="#fff"/></g>`;
+svg.innerHTML = s;
+}
+// Medidores de economia
+const g = [['Armários do Acolhimento', 70, '70%'], ['Estoque da Manutenção', 60, '≈60%'], ['Ventilação das usinas', 50, '50%']];
+const arc = p => { const a = Math.PI * (1 - p / 100), x = 90 + 70 * Math.cos(a), y = 90 - 70 * Math.sin(a); return `M20 90A70 70 0 0 1 ${x.toFixed(1)} ${y.toFixed(1)}`; };
+document.getElementById('gauges').innerHTML = g.map(([t, p, l]) => `<div><svg viewBox="0 0 180 100" role="img" aria-label="${t}: ${l} de economia"><path d="M20 90A70 70 0 0 1 160 90" fill="none" stroke="var(--line)" stroke-width="18" stroke-linecap="round"/><path d="${arc(p)}" fill="none" stroke="#14A7A0" stroke-width="18" stroke-linecap="round"/></svg><b>${l}</b><span>${t}</span></div>`).join('');
+// Navegação
+const deck = document.getElementById('deck');
+const total = deck.querySelectorAll('.s').length;
+const nEl = document.getElementById('n'), bar = document.getElementById('bar');
+const prev = document.getElementById('prev'), next = document.getElementById('next');
+let cur = 0;
+const go = i => { i = Math.max(0, Math.min(total - 1, i)); deck.scrollTo({ left: i * deck.clientWidth }); };
+const update = () => {
+cur = Math.round(deck.scrollLeft / Math.max(1, deck.clientWidth));
+nEl.textContent = (cur + 1) + ' / ' + total;
+bar.style.width = ((cur + 1) / total * 100) + '%';
+prev.disabled = cur === 0; next.disabled = cur === total - 1;
+};
+prev.addEventListener('click', () => go(cur - 1));
+next.addEventListener('click', () => go(cur + 1));
+deck.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+addEventListener('keydown', e => {
+if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(cur + 1); }
+else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(cur - 1); }
+else if (e.key === 'Home') go(0); else if (e.key === 'End') go(total - 1);
+});
+const ro = new ResizeObserver(() => { deck.style.scrollBehavior = 'auto'; deck.scrollLeft = cur * deck.clientWidth; deck.style.scrollBehavior = ''; });
+ro.observe(deck);
+update();
+}
+</script>
+</body>
+</html>
